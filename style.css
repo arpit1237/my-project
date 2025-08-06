@@ -1,0 +1,26 @@
+div{
+    margin: 50px;
+    height: 200px;
+    width: 200px;
+    background-color: aliceblue;
+
+}
+h1{
+    text-align: center;
+    font-size: 100px;
+}
+body{
+    background-image: url("Pizza-3007395.jpg");
+    background-size: cover;
+}
+div img{
+    height: 100%;
+    width: 100%;
+}
+p{
+    color: aliceblue;
+    font-size: 15px;
+    border: solid;
+    border-color: aliceblue;
+    background-color: black;
+}
